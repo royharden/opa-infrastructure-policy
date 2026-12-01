@@ -1,0 +1,10 @@
+{
+  "upstream": "https://github.com/open-policy-agent/opa",
+  "source_commit": "d4c8d0c8812290c3e3715ca4cf958f75283f6ec4",
+  "release_tag": "v1.22.0",
+  "platform": "linux/amd64",
+  "asset_name": "opa_linux_amd64",
+  "asset_size": 63997271,
+  "asset_sha256": "ab4d4f59b3f2e64bfc8b4bde7a1eeb2eb08480dffea685b4bd8297c553769a3a",
+  "download_url": "https://github.com/open-policy-agent/opa/releases/download/v1.22.0/opa_linux_amd64"
+}
